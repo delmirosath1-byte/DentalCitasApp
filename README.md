@@ -1,2 +1,21 @@
-# DentalCitasApp
-DentalCitas App es una aplicación móvil desarrollada para facilitar la gestión de citas odontológicas. Permite a los pacientes reservar, consultar, cancelar y reprogramar citas desde su dispositivo móvil, mejorando la organización de los consultorios dentales y la atención al paciente.
+Descripción:
+Aplicación web para la gestión de citas dentales.
+
+Tecnologías utilizadas:
+
+HTML
+CSS
+JavaScript
+LocalStorage
+
+Funcionalidades:
+
+Registrar citas de pacientes
+Editar citas existentes
+Eliminar citas
+Búsqueda de pacientes
+Filtro por estado (pendiente, completada, cancelada)
+Almacenamiento local sin servidor
+
+Cómo usar:
+Abrir el archivo index.html en cualquier navegador.
